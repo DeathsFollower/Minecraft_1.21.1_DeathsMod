@@ -1,6 +1,7 @@
 package death.mod1;
 
 import death.mod1.Item.ModItems;
+import death.mod1.block.ModBlocks;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -15,6 +16,7 @@ public class DeathsMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 	}
 
 	public static Identifier id(String path) {

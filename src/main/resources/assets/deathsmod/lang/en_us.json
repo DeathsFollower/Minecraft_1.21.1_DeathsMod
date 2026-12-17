@@ -1,4 +1,7 @@
 {
   "item.deathsmod.pink_garnet": "Pink Garnet",
-  "item.deathsmod.raw_pink_garnet": "Raw Pink Garnet"
+  "item.deathsmod.raw_pink_garnet": "Raw Pink Garnet",
+
+  "block.deathsmod.pink_garnet_block": "Block of Pink Garnet",
+  "block.deathsmod.raw_pink_garnet_block": "Block of Raw Pink Garnet"
 }
