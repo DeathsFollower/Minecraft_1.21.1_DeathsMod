@@ -16,13 +16,13 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"death.mod1.DeathsMod"
+          "deathsmod.DeathsMod"
 		],
 		"fabric-datagen": [
-			"death.mod1.DeathsModDataGenerator"
+          "deathsmod.DeathsModDataGenerator"
 		],
 		"client": [
-			"death.mod1.DeathsModClient"
+          "deathsmod.DeathsModClient"
 		]
 	},
 	"mixins": [

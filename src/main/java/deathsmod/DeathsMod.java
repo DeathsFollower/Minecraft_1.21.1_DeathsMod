@@ -1,7 +1,8 @@
-package death.mod1;
+package deathsmod;
 
-import death.mod1.Item.ModItems;
-import death.mod1.block.ModBlocks;
+import deathsmod.Item.ModItemGroups;
+import deathsmod.Item.ModItems;
+import deathsmod.block.ModBlocks;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.util.Identifier;
@@ -15,6 +16,8 @@ public class DeathsMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModItemGroups.registerItemGroups();
+
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
 	}

@@ -1,6 +1,6 @@
-package death.mod1.Item;
+package deathsmod.Item;
 
-import death.mod1.DeathsMod;
+import deathsmod.DeathsMod;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;

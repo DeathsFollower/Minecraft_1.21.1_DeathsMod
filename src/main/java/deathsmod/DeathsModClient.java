@@ -1,4 +1,4 @@
-package death.mod1;
+package deathsmod;
 
 import net.fabricmc.api.ClientModInitializer;
 
