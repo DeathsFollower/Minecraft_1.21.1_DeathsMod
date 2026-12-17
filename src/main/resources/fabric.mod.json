@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "deathsmod",
+	"version": "${version}",
+	"name": "DeathsMod",
+	"description": "First Mod attempt by DeathsFollower",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/deathsmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"death.mod1.DeathsMod"
+		],
+		"fabric-datagen": [
+			"death.mod1.DeathsModDataGenerator"
+		],
+		"client": [
+			"death.mod1.DeathsModClient"
+		]
+	},
+	"mixins": [
+		"deathsmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
