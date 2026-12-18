@@ -5,6 +5,9 @@
   "block.deathsmod.pink_garnet_block": "Block of Pink Garnet",
   "block.deathsmod.raw_pink_garnet_block": "Block of Raw Pink Garnet",
 
+  "block.deathsmod.pink_garnet_ore": "Pink Garnet Ore",
+  "block.deathsmod.pink_garnet_deepslate_ore": "Pink Deepslate Garnet Ore",
+
   "itemgroup.deathsmod.pink_garnent_items": "Pink Garnet Items",
   "itemgroup.deathsmod.pink_garnent_blocks": "Pink Garnet Blocks"
 }

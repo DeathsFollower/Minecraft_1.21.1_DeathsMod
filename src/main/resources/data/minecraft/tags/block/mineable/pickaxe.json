@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "deathsmod:pink_garnet_block",
+    "deathsmod:raw_pink_garnet_block",
+    "deathsmod:pink_garnet_ore",
+    "deathsmod:pink_garnet_deepslate_ore"
+  ]
+}
